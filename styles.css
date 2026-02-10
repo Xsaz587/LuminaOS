@@ -1,0 +1,185 @@
+/* Beautiful OS Stylesheet */
+
+QMainWindow {
+    background-color: #0a0e27;
+}
+
+QWidget {
+    background-color: #0a0e27;
+    color: #00ff00;
+}
+
+#desktop {
+    background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+}
+
+#desktop_icon {
+    background-color: #1a1f3a;
+    border: 2px solid #0066cc;
+    border-radius: 8px;
+    color: #00ff00;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+#desktop_icon:hover {
+    background-color: #0066cc;
+    border: 2px solid #00ff00;
+}
+
+#desktop_icon:pressed {
+    background-color: #004499;
+}
+
+/* Кнопки */
+QPushButton {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 16px;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+QPushButton:hover {
+    background-color: #0080ff;
+}
+
+QPushButton:pressed {
+    background-color: #004499;
+}
+
+/* Текстовые поля */
+QLineEdit {
+    background-color: #1e1e1e;
+    color: #00ff00;
+    border: 2px solid #0066cc;
+    border-radius: 5px;
+    padding: 5px;
+    selection-background-color: #0066cc;
+}
+
+QLineEdit:focus {
+    border: 2px solid #00ff00;
+}
+
+QTextEdit {
+    background-color: #1e1e1e;
+    color: #00ff00;
+    border: 2px solid #0066cc;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+QTextEdit:focus {
+    border: 2px solid #00ff00;
+}
+
+/* Списки */
+QListWidget {
+    background-color: #1e1e1e;
+    color: #00ff00;
+    border: 2px solid #0066cc;
+    border-radius: 5px;
+}
+
+QListWidget::item:selected {
+    background-color: #0066cc;
+}
+
+QListWidget::item:hover {
+    background-color: #004499;
+}
+
+/* Метки */
+QLabel {
+    color: #00ff00;
+    font-weight: bold;
+}
+
+/* Spinbox */
+QSpinBox {
+    background-color: #1e1e1e;
+    color: #00ff00;
+    border: 2px solid #0066cc;
+    border-radius: 5px;
+}
+
+QSpinBox::up-button, QSpinBox::down-button {
+    background-color: #0066cc;
+}
+
+/* ComboBox */
+QComboBox {
+    background-color: #1e1e1e;
+    color: #00ff00;
+    border: 2px solid #0066cc;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+QComboBox::drop-down {
+    border: none;
+    background-color: #0066cc;
+}
+
+/* Панель меню */
+QMenuBar {
+    background-color: #1a1f3a;
+    color: #00ff00;
+    border-bottom: 2px solid #0066cc;
+}
+
+QMenuBar::item:selected {
+    background-color: #0066cc;
+}
+
+/* Статус-бар */
+QStatusBar {
+    background-color: #1a1f3a;
+    color: #00ff00;
+    border-top: 2px solid #0066cc;
+}
+
+/* Диалоги */
+QMessageBox {
+    background-color: #0a0e27;
+}
+
+QMessageBox QLabel {
+    color: #00ff00;
+}
+
+/* Скроллбарс */
+QScrollBar:vertical {
+    background-color: #1e1e1e;
+    border: 2px solid #0066cc;
+    border-radius: 5px;
+    width: 15px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #0066cc;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #0080ff;
+}
+
+QScrollBar:horizontal {
+    background-color: #1e1e1e;
+    border: 2px solid #0066cc;
+    border-radius: 5px;
+    height: 15px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #0066cc;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #0080ff;
+}

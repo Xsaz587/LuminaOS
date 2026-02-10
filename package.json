@@ -1,0 +1,38 @@
+{
+  "name": "beautiful-os",
+  "version": "1.0.0",
+  "description": "Красивая операционная система на Electron + React",
+  "main": "index.js",
+  "homepage": "./",
+  "scripts": {
+    "start": "npx electron .",
+    "dev": "npx electron .",
+    "build": "npx electron .",
+    "electron": "npx electron .",
+    "electron-dev": "npx electron . --development"
+  },
+  "dependencies": {
+    "electron-is-dev": "^2.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "react-scripts": "5.0.1",
+    "concurrently": "^7.6.0",
+    "wait-on": "^7.0.1"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "proxy": "http://localhost:3001"
+}
